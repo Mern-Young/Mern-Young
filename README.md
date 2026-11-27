@@ -2,7 +2,7 @@
 - 👀 I’m interested in CS
 - 🌱 I’m currently learning CS
 - 💞️ I’m looking to collaborate on CS
-- 📫 How to reach me 1419550458@qq.com
+- 📫 How to reach me summeryoung@mmiang.com
 - 😄 Pronouns: Never abandon. Never take everything easy.
 - ⚡ Fun fact: ...
 
